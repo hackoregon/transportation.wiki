@@ -24,6 +24,7 @@ GET /points - all point data in the database
 * Create APIs to serve all data from three main models.
 
 
+
 ## Before the Transportation Meeting on Feb 7th, 2017.
 
 - Get at least three APIs into the AWS database server, preferably including at least one of each point, line, and polygon feature type.
