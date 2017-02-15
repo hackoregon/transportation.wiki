@@ -1,4 +1,14 @@
 
+## Notes from Feb 14th meeting
+
+* Emily is confirmed for the evening of the 21st but we haven't made as much progress on the frontend as hoped, so we will need to evaluate this in a couple of days.  
+* Kevin was able to build on the backend and a full Points API endpoint can now be created from the backend repo, populated with the CIP Points data.  A bit of work is still needed (requirements.txt, readme, etc...) to ensure people can download the backend repo and generate an API.
+* Megan created a high-level github issue in the frontend repo for work to be done on the alpha.
+* Ed is finishing up a geocoding api that we can use to geocode manually entered data
+* Melissa is working on getting set up to contribute to frontend styling
+
+
+
 ## Notes from Feb 8th meeting
 
 * Emily (from PBOT) will likely attend our Feb 21st meeting.  We would like to have an Alpha running before then.
